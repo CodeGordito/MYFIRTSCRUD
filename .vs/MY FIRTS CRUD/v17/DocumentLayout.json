@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|c:\\users\\heyke\\onedrive\\escritorio\\tareas este cuatrimestre\\programacion ll\\programas\\my firts crud\\views\\medicamentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|solutionrelative:views\\medicamentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\models\\modelfarmacia.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|solutionrelative:models\\modelfarmacia.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\models\\medicamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|solutionrelative:models\\medicamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\controllers\\medicamentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05992C7F-E614-43CC-98C8-24AA838BF970}|MY FIRTS CRUD.csproj|solutionrelative:controllers\\medicamentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Views\\Medicamentos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Medicamentos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Views\\Medicamentos\\Index.cshtml",
+              "RelativeToolTip": "Views\\Medicamentos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T14:56:48.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MedicamentosController.cs",
+              "DocumentMoniker": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Controllers\\MedicamentosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MedicamentosController.cs",
+              "ToolTip": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Controllers\\MedicamentosController.cs",
+              "RelativeToolTip": "Controllers\\MedicamentosController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T14:47:47.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Medicamentos.cs",
+              "DocumentMoniker": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Models\\Medicamentos.cs",
+              "RelativeDocumentMoniker": "Models\\Medicamentos.cs",
+              "ToolTip": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Models\\Medicamentos.cs",
+              "RelativeToolTip": "Models\\Medicamentos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T14:40:16.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModelFarmacia.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Models\\ModelFarmacia.edmx",
+              "RelativeDocumentMoniker": "Models\\ModelFarmacia.edmx",
+              "ToolTip": "C:\\Users\\heyke\\OneDrive\\Escritorio\\Tareas este Cuatrimestre\\PROGRAMACION ll\\PROGRAMAS\\MY FIRTS CRUD\\Models\\ModelFarmacia.edmx [Diagram1]",
+              "RelativeToolTip": "Models\\ModelFarmacia.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-02-04T11:32:26.658Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
